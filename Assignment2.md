@@ -15,5 +15,10 @@
 설정한 피벳테이블을 시트로 저장(파일명의 특수기호 '_'로 대체할 것)
 
 QGIS에서 데이터원본관리자 선택 후 London_Borough_Excluding_MHW.shp 파일 삽입
-![캡처3](https://user-images.githubusercontent.com/112860356/189266010-78713756-b438-458f-9d27-8fc7e612b3c2.PNG)
+![캡처3](https://user-images.githubusercontent.com/112860356/189266010-78713756-b438-458f-9d27-8fc7e612b3c2.PN
+
+![캡처4](https://user-images.githubusercontent.com/112860356/189266420-5472a079-0983-41e6-97b6-7ea52ab59697.PNG)
+G)
+
+
 
