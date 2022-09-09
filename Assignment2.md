@@ -10,3 +10,4 @@
 ![캡처1](https://user-images.githubusercontent.com/112860356/189260221-378187fd-ef68-4156-966b-adcdb0ff5c3e.PNG)
 피뱃테이블에서 code, year, total_action_taken 선택
 
+![캡처2](https://user-images.githubusercontent.com/112860356/189260798-8e7c1420-4971-43b5-bc15-28367aeea6de.PNG)
