@@ -1,4 +1,5 @@
 ![install](https://user-images.githubusercontent.com/112860356/191281406-02aac746-6de7-46c8-bc62-2cab95053391.png)
+필요한 패키지 인스톨
 ![read](https://user-images.githubusercontent.com/112860356/191281472-0762cb55-df02-4ba0-a1ce-84bab64e4c52.png)
 ![pivet](https://user-images.githubusercontent.com/112860356/191281492-65018caf-58e0-403f-80ba-fe96268e58d4.png)
 ![summary](https://user-images.githubusercontent.com/112860356/191281515-b14ea690-cd32-450a-b1db-373169180b07.png)
