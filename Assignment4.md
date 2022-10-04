@@ -26,7 +26,13 @@
 
 ![화면 캡처 2022-10-04 171121](https://user-images.githubusercontent.com/112860356/193771684-47dd3e6e-734c-4e6b-979c-dcabe72bcab4.png)
 
-![Uploading 화면 캡처 2022-10-04 171215.png…]()
+![화면 캡처 2022-10-04 171215](https://user-images.githubusercontent.com/112860356/193772073-6e0cf1ac-fdcd-411c-b799-17faa088587f.png)
+
+![화면 캡처 2022-10-04 171403](https://user-images.githubusercontent.com/112860356/193771899-6f19fa06-1ae8-48c6-93f4-563866359e46.png)
+
+![화면 캡처 2022-10-04 171654](https://user-images.githubusercontent.com/112860356/193771946-892ad6ca-d953-4a30-9e42-2c316ed23547.png)
+
+![화면 캡처 2022-10-04 172114](https://user-images.githubusercontent.com/112860356/193772001-a5251ed5-16db-439c-9282-7a7453cfbc0c.png)
 
 
 
