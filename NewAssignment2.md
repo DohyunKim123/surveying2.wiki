@@ -1,4 +1,5 @@
 ![스크린샷 2023-10-16 055656](https://github.com/DohyunKim123/surveying2/assets/112860356/6af7def0-5b33-4106-b9cc-bae510b01582)
+국가공간정보포털에서 shp파일 다운로드
 ![스크린샷 2023-10-16 060003](https://github.com/DohyunKim123/surveying2/assets/112860356/abf81564-5d2b-4839-8730-24fd5253e9a6)
 ![스크린샷 2023-10-16 060155](https://github.com/DohyunKim123/surveying2/assets/112860356/37152003-db6e-416f-ae1c-e4dccb615a10)
 ![스크린샷 2023-10-16 060453](https://github.com/DohyunKim123/surveying2/assets/112860356/de14b1ab-8292-4da0-8cb4-a74a2b35516f)
